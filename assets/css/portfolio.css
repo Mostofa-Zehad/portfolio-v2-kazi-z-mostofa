@@ -1076,6 +1076,15 @@ section {
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
+.project-thumb {
+  display: block;
+  width: calc(100% + 3.5rem);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  margin: -1.75rem -1.75rem 1.25rem;
+}
+
 .project-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-glow);
