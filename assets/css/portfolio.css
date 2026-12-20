@@ -1270,6 +1270,12 @@ section {
   font-size: 2.2rem;
 }
 
+.pub-thumb-illustration {
+  width: 82%;
+  height: auto;
+  display: block;
+}
+
 .pub-card:hover {
   transform: translateY(-3px);
   border-color: rgba(8, 145, 178, 0.35);
